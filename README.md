@@ -14,15 +14,10 @@ npm run dev
 
 ```vue
 <button
-  v-badge:bottom-left.outline.square="{
+  v-badge:bottom-left.outline="{
     value: 7,
     color: '#2563eb',
-    textColor: '#ffffff',
-    size: 18,
-    thickness: 2,
-    offset: [0, 0],
-    max: 9,
-    clean: false
+    size: 18
   }"
 >
   Settings
@@ -31,7 +26,7 @@ npm run dev
 
 ## Аргументы (позиция)
 
-`top-right` | `top-left` | `bottom-right` | `bottom-left`
+`top-right` | `bottom-left`
 
 ```vue
 <button v-badge:top-right="3">Inbox</button>
@@ -40,11 +35,7 @@ npm run dev
 ## Модификаторы
 
 `dot` — точка без текста  
-`outline` — прозрачный фон, видна рамка  
-`square` — скругленный квадрат  
-`static` — бейдж в потоке (не absolute)  
-`hide` — принудительно скрыть  
-`clean` — скрыть при пустом/нулевом значении
+`outline` — прозрачный фон, видна рамка
 
 ```vue
 <span v-badge:top-right.dot="{ color: '#22c55e' }">Online</span>
@@ -55,13 +46,8 @@ npm run dev
 ```ts
 {
   value: number | string | null,
-  color: string,       // фон
-  textColor: string,   // текст
-  size: number,        // диаметр
-  thickness: number,   // толщина рамки
-  offset: number | [x, y] | { x, y },
-  max: number | null,  // 9 -> 9+
-  clean: boolean       // скрывать пустой/нулевой
+  color: string, // фон
+  size: number   // диаметр
 }
 ```
 
